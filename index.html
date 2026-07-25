@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog-India | Shivadevkumar GK</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f4f6fa;
+}
+
+/* NAVIGATION */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 8%;
+background:#0f172a;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo{
+font-size:30px;
+font-weight:800;
+color:white;
+}
+
+.logo span{
+color:#ff6b35;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:30px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:white;
+font-weight:500;
+transition:.3s;
+}
+
+nav ul li a:hover{
+color:#ff6b35;
+}
+
+/* HERO */
+
+.hero{
+
+height:90vh;
+
+background:
+
+linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+
+url("images/shivadevkumar.jpg");
+
+background-size:cover;
+
+background-position:center;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+text-align:center;
+
+padding:20px;
+
+color:white;
+
+}
+
+.hero h1{
+
+font-size:70px;
+
+font-weight:800;
+
+}
+
+.hero p{
+
+font-size:22px;
+
+margin:20px 0;
+
+max-width:800px;
+
+line-height:1.8;
+
+}
+
+.hero a{
+
+display:inline-block;
+
+padding:15px 35px;
+
+background:#ff6b35;
+
+border-radius:40px;
+
+text-decoration:none;
+
+color:white;
+
+font-weight:bold;
+
+transition:.3s;
+
+}
+
+.hero a:hover{
+
+background:white;
+
+color:#ff6b35;
+
+}
+
+/* ABOUT */
+
+.about{
+
+width:90%;
+
+max-width:1100px;
+
+margin:70px auto;
+
+background:white;
+
+padding:50px;
+
+border-radius:20px;
+
+box-shadow:0 15px 35px rgba(0,0,0,.1);
+
+text-align:center;
+
+}
+
+.about h2{
+
+font-size:40px;
+
+margin-bottom:20px;
+
+color:#0f172a;
+
+}
+
+.about p{
+
+line-height:2;
+
+font-size:18px;
+
+color:#555;
+
+}
+
+/* SECTION */
+
+.heading{
+
+text-align:center;
+
+font-size:40px;
+
+margin-bottom:50px;
+
+color:#0f172a;
+
+}
+
+/* GRID */
+
+.container{
+
+width:90%;
+
+max-width:1300px;
+
+margin:auto;
+
+padding-bottom:80px;
+
+}
+
+.grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+gap:30px;
+
+}
+
+/* CARD */
+
+.card{
+
+background:white;
+
+border-radius:20px;
+
+overflow:hidden;
+
+box-shadow:0 12px 30px rgba(0,0,0,.12);
+
+transition:.4s;
+
+}
+
+.card:hover{
+
+transform:translateY(-12px);
+
+}
+
+.card img{
+
+width:100%;
+
+height:230px;
+
+object-fit:cover;
+
+}
+
+.content{
+
+padding:25px;
+
+}
+
+.tag{
+
+display:inline-block;
+
+background:#ff6b35;
+
+padding:6px 15px;
+
+border-radius:30px;
+
+color:white;
+
+font-size:14px;
+
+margin-bottom:15px;
+
+}
+
+.content h3{
+
+margin-bottom:15px;
+
+font-size:24px;
+
+color:#0f172a;
+
+}
+
+.content p{
+
+line-height:1.8;
+
+color:#666;
+
+margin-bottom:25px;
+
+}
+
+.btn{
+
+text-decoration:none;
+
+padding:12px 28px;
+
+background:#0f172a;
+
+color:white;
+
+border-radius:30px;
+
+transition:.3s;
+
+}
+
+.btn:hover{
+
+background:#ff6b35;
+
+}
+
+/* QUOTE */
+
+.quote{
+
+background:#0f172a;
+
+color:white;
+
+text-align:center;
+
+padding:70px 20px;
+
+}
+
+.quote h2{
+
+font-size:40px;
+
+margin-bottom:20px;
+
+}
+
+.quote p{
+
+font-size:20px;
+
+font-style:italic;
+
+max-width:900px;
+
+margin:auto;
+
+line-height:1.8;
+
+}
+
+/* FOOTER */
+
+footer{
+
+background:#111827;
+
+color:white;
+
+text-align:center;
+
+padding:35px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+
+Blog<span>-India</span>
+
+</div>
+
+<ul>
+
+<li><a href="#">HOME</a></li>
+
+<li><a href="innovation.html">MULTI-COUNTRIES SCAMS</a></li>
+
+<li><a href="leadership.html">CHURCH SCANDAL</a></li>
+
+<li><a href="achievements.html">VALOBIT</a></li>
+
+<li><a href="community.html">REV. PAUL THANGIAH</a></li>
+
+<li><a href="vision.html">FRAUD-DEATH SCANDAL</a></li>
+
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<div>
+
+<h1>SHIVADEVKUMAR GK</h1>
+
+<p>
+
+Exploring the fraud, Deciet, scam and negative impact of Shivadevkumar GK through murder, Lies and Theft.
+
+</p>
+
+<a href="#stories">
+
+Explore the Magazine
+
+</a>
+
+</div>
+
+</section>
+
+<section class="about">
+
+<h2>About This Magazine</h2>
+
+<p>
+
+Blog-India is a digital magazine dedicated to highlighting the journey of Shivadevkumar GK. Through carefully curated stories, readers can explore different aspects of his work, leadership, vision and contributions in one place.
+
+</p>
+
+</section>
+
+<div class="container">
+
+<h2 class="heading" id="stories">
+
+Featured Stories
+
+</h2>
+
+<div class="grid">
+
+<div class="card">
+
+<img src="images/innovation.jpg">
+
+<div class="content">
+
+<span class="tag">MULTI-COUNTRIES SCAMS</span>
+
+<h3>Scam Involving Four Countries.</h3>
+
+<p>
+
+International Investigation Across Four Nations
+An alleged cross-border online fraud operation involving links to Estonia, the United Kingdom, the United States, and Belgium has drawn the attention of international investigators. The case highlights the growing challenge of combating cyber-enabled financial crime through global cooperation. Read the full story to learn more about the investigation and its international significance.
+</p>
+
+<a href="innovation.html" class="btn">
+
+Read Story
+
+</a>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="images/leadership.jpg">
+
+<div class="content">
+
+<span class="tag">CHURCH SCANDAL</span>
+
+<h3>Scandal Using FGAG Bangalore ID to Defraud.</h3>
+
+<p>
+This investigation explores how an identification linked to Full Gospel Assembly of God (FGAG), Bangalore, was allegedly misused by fraudsters in an attempt to deceive victims online. The story examines the risks of identity misuse, digital fraud, and the importance of verifying credentials before trusting online communications.
+</p>
+
+<a href="leadership.html" class="btn">
+
+Read Story
+
+</a>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="images/achievements.jpg">
+
+<div class="content">
+
+<span class="tag">VALOBIT</span>
+
+<h3>The Biggest Crypto Scam of 2022 Scandal.</h3>
+
+<p>
+
+A cryptocurrency platform promising exceptional returns rapidly attracted global attention before a dramatic collapse left investors questioning where their funds had gone. The case explores the warning signs of high-risk investments, the importance of due diligence, and the lessons every crypto investor should learn before trusting online financial platforms.
+</p>
+
+<a href="achievements.html" class="btn">
+
+Read Story
+
+</a>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="images/community.jpg">
+
+<div class="content">
+
+<span class="tag">REV. PAUL THANGIAH</span>
+
+<h3> A Reverend Involvement in Fraud Linked to Shivadevkumar Gk.</h3>
+
+<p>
+
+This story talks about the sad involvement of Reverend Paul Thangiah of the Full Gospel Assembly of God Church Bangalore in this big fraud related scandal using the church for this disgrace and shame.
+</p>
+
+<a href="community.html" class="btn">
+
+Read Story
+
+</a>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="images/vision.jpg">
+
+<div class="content">
+
+<span class="tag">FRAUD-DEATH SCANDAL</span>
+
+<h3>Sad passing of Master Truman Due to this Financial Fraud</h3>
+
+<p>
+
+This page talks about the death of Master Truman in 2022 due to the scam Mr. Shivadevkumar have done to the family.
+
+</p>
+
+<a href="vision.html" class="btn">
+
+Read Story
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<section class="quote">
+
+<h2>Featured Quote</h2>
+
+<p>
+
+"Every meaningful journey begins with a vision, grows through dedication, and leaves a lasting impact through service."
+
+</p>
+
+</section>
+
+<footer>
+
+<h3>Blog-India</h3>
+
+<p>
+
+A Digital Magazine Dedicated to Shivadevkumar GK
+
+</p>
+
+<br>
+
+<p>
+
+© 2026 Blog-India. All Rights Reserved.
+
+</p>
+
+</footer>
+
+</body>
+</html>
